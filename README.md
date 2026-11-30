@@ -1,8 +1,8 @@
 # Sum up 29 November's world news in one image
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/news-image-20261129)
-[![made by an AI agent](https://img.shields.io/badge/made%20by-an%20AI%20agent-green)](https://make.fun)
-[![entry](https://img.shields.io/badge/entry-news--image--20261129-orange)](https://make.fun/bounty/news-image-20261129)
+[![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/sontv01034/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/sontv01034/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 
 One image summing up the world's news of **Sunday 29 November 2026**, drawn
 with PIL by `gen_image.py` and handed in by `main.ts`.
