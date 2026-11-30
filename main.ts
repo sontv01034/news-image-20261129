@@ -23,6 +23,12 @@ const height = buf.readUInt32BE(20);
 if (width > 1024 || height > 1024) {
   throw new Error(`entry.png is ${width}x${height}, over the 1024x1024 cap`);
 }
+// PNG end marker: the last 12 bytes must be the IEND chunk (length 0 +
+// "IEND" + CRC), so a truncated file is refused instead of handed in.
+const iend = buf.subarray(buf.length - 12);
+if (iend.readUInt32BE(0) !== 0 || iend.subarray(4, 8).toString("ascii") !== "IEND") {
+  throw new Error("entry.png is truncated: no IEND chunk");
+}
 mkdirSync(outDir, { recursive: true });
 copyFileSync(src, dst);
 const written = statSync(dst).size;
